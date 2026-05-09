@@ -5,6 +5,64 @@ import Quiz from "./components/Quiz";
 import Leaderboard from "./components/Leaderboard";
 import Stats from "./components/Stats";
 
+const buildShellStyles = darkMode => ({
+  app: {
+    minHeight: "100vh",
+    background: darkMode ? "#020617" : "#f1f5f9",
+    color: darkMode ? "#ffffff" : "#020617",
+    fontFamily: "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+  },
+  main: {
+    minHeight: "100vh",
+    padding: "24px 16px",
+    transition: "background-color 150ms ease, color 150ms ease"
+  },
+  container: {
+    width: "100%",
+    maxWidth: "72rem",
+    minHeight: "calc(100vh - 48px)",
+    margin: "0 auto",
+    display: "flex",
+    flexDirection: "column",
+    justifyContent: "center",
+    gap: "20px"
+  },
+  header: {
+    display: "flex",
+    alignItems: "center",
+    justifyContent: "space-between",
+    gap: "16px"
+  },
+  label: {
+    margin: 0,
+    color: darkMode ? "#a5b4fc" : "#4f46e5",
+    fontSize: "14px",
+    lineHeight: "20px",
+    fontWeight: 700,
+    letterSpacing: "0.18em",
+    textTransform: "uppercase"
+  },
+  title: {
+    margin: 0,
+    fontSize: "clamp(24px, 4vw, 30px)",
+    lineHeight: 1.2,
+    fontWeight: 800,
+    letterSpacing: 0
+  },
+  themeButton: {
+    minHeight: "40px",
+    borderRadius: "9999px",
+    border: `1px solid ${darkMode ? "#334155" : "#cbd5e1"}`,
+    background: darkMode ? "#0f172a" : "#ffffff",
+    color: darkMode ? "#f1f5f9" : "#334155",
+    padding: "8px 16px",
+    fontSize: "14px",
+    fontWeight: 700,
+    boxShadow: "0 1px 2px rgba(15, 23, 42, .08)",
+    cursor: "pointer"
+  }
+});
+
 function App() {
   const [player, setPlayer] = useState("");
   const [gameOver, setGameOver] = useState(false);
@@ -20,7 +78,7 @@ function App() {
     return window.matchMedia("(prefers-color-scheme: dark)").matches;
   });
 
-  const API = "https://quiz-app-1-s9c3.onrender.com";
+  const API = process.env.REACT_APP_API_URL || window.location.origin;
 
   useEffect(() => {
     localStorage.setItem("quiz-theme", darkMode ? "dark" : "light");
@@ -45,16 +103,18 @@ function App() {
     setGameOver(true);
   };
 
+  const styles = buildShellStyles(darkMode);
+
   return (
-    <div className={darkMode ? "dark" : ""}>
-      <main className="min-h-screen bg-slate-100 px-4 py-6 text-slate-950 transition-colors duration-300 dark:bg-slate-950 dark:text-white sm:px-6">
-        <div className="mx-auto flex min-h-[calc(100vh-3rem)] w-full max-w-6xl flex-col justify-center gap-5">
-          <div className="flex items-center justify-between">
+    <div className={darkMode ? "dark" : ""} style={styles.app}>
+      <main className="min-h-screen bg-slate-100 px-4 py-6 text-slate-950 transition-colors duration-300 dark:bg-slate-950 dark:text-white sm:px-6" style={styles.main}>
+        <div className="mx-auto flex min-h-[calc(100vh-3rem)] w-full max-w-6xl flex-col justify-center gap-5" style={styles.container}>
+          <div className="flex items-center justify-between" style={styles.header}>
             <div>
-              <p className="text-sm font-semibold uppercase tracking-[0.18em] text-indigo-600 dark:text-indigo-300">
+              <p className="text-sm font-semibold uppercase tracking-[0.18em] text-indigo-600 dark:text-indigo-300" style={styles.label}>
                 Quiz App
               </p>
-              <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">
+              <h1 className="text-2xl font-bold tracking-tight sm:text-3xl" style={styles.title}>
                 Aptitude Test Platform
               </h1>
             </div>
@@ -62,6 +122,7 @@ function App() {
             <button
               className="w-auto rounded-full border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-700 shadow-sm transition hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:bg-slate-800"
               onClick={() => setDarkMode(value => !value)}
+              style={styles.themeButton}
             >
               {darkMode ? "Light" : "Dark"}
             </button>
@@ -76,7 +137,7 @@ function App() {
                 exit={{ opacity: 0, y: -18 }}
                 transition={{ duration: 0.28 }}
               >
-                <Start setPlayer={startPlayer} />
+                <Start darkMode={darkMode} setPlayer={startPlayer} />
               </motion.div>
             )}
 
