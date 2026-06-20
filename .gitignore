@@ -1,16 +1,13 @@
 node_modules/
 quiz-react/node_modules/
+
 quiz-react/build/
-static/
+coverage/
 
 *.log
 .env
 .env.*
 !.env.example
+!**/.env.example
 
-/asset-manifest.json
-/favicon.ico
-/logo192.png
-/logo512.png
-/manifest.json
-/robots.txt
+.DS_Store

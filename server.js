@@ -36,6 +36,135 @@ app.get("/health", (req, res) => {
   res.send("Quiz API is running 🚀");
 });
 
+function normalizeGeneratedQuestions(questions, defaults) {
+  return questions
+    .map((question, index) => {
+      const answer = String(question.answer || "").trim();
+      const prompt = String(question.question || "").trim();
+      const options = Array.isArray(question.options)
+        ? question.options.map(option => String(option).trim()).filter(Boolean)
+        : [];
+
+      if (!prompt || !answer || options.length < 4) return null;
+
+      const uniqueOptions = [...new Set([answer, ...options])].slice(0, 4);
+
+      return {
+        id: `ai-real-${Date.now()}-${index}`,
+        section: defaults.section,
+        chapter: defaults.chapter,
+        difficulty: defaults.difficulty,
+        quiz: defaults.quiz,
+        question: prompt,
+        options: uniqueOptions,
+        answer
+      };
+    })
+    .filter(Boolean);
+}
+
+app.post("/generate-questions", async (req, res) => {
+  const apiKey = process.env.GEMINI_API_KEY;
+
+  if (!apiKey || apiKey === "your-gemini-api-key") {
+    return res.status(503).json({
+      message: "GEMINI_API_KEY is missing. Add it to .env and restart the server to generate real AI questions."
+    });
+  }
+
+  const section = String(req.body.section || "Quantitative").trim();
+  const chapter = String(req.body.chapter || req.body.topic || "General").trim();
+  const difficulty = String(req.body.difficulty || "Easy").trim();
+  const quiz = String(req.body.quiz || "Quiz1").trim();
+  const topic = String(req.body.topic || chapter).trim();
+  const count = Math.min(20, Math.max(1, Number(req.body.count) || 5));
+
+  try {
+    const model = process.env.GEMINI_MODEL || "gemini-2.5-flash";
+    const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
+      method: "POST",
+      headers: {
+        "x-goog-api-key": apiKey,
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify({
+        contents: [
+          {
+            role: "user",
+            parts: [
+              {
+                text: [
+                  "You are an expert aptitude test question setter.",
+                  "Create original, exam-ready multiple-choice questions.",
+                  `Section: ${section}`,
+                  `Chapter: ${chapter}`,
+                  `Topic: ${topic}`,
+                  `Difficulty: ${difficulty}`,
+                  `Quiz: ${quiz}`,
+                  `Count: ${count}`,
+                  "Rules:",
+                  "- Respect the exact topic and difficulty.",
+                  "- Difficult questions must require multi-step reasoning.",
+                  "- Avoid repeating the same pattern.",
+                  "- Each question must have exactly 4 options.",
+                  "- The answer must exactly match one of the options."
+                ].join("\n")
+              }
+            ]
+          }
+        ],
+        generationConfig: {
+          responseMimeType: "application/json",
+          responseSchema: {
+            type: "OBJECT",
+            properties: {
+              questions: {
+                type: "ARRAY",
+                items: {
+                  type: "OBJECT",
+                  properties: {
+                    question: { type: "STRING" },
+                    options: {
+                      type: "ARRAY",
+                      items: { type: "STRING" }
+                    },
+                    answer: { type: "STRING" }
+                  },
+                  required: ["question", "options", "answer"],
+                  propertyOrdering: ["question", "options", "answer"]
+                }
+              }
+            },
+            required: ["questions"],
+            propertyOrdering: ["questions"]
+          }
+        }
+      })
+    });
+
+    const data = await response.json();
+
+    if (!response.ok) {
+      return res.status(response.status).json({
+        message: data.error?.message || "Gemini question generation failed."
+      });
+    }
+
+    const text = data.candidates?.[0]?.content?.parts?.map(part => part.text || "").join("") || "";
+    const parsed = JSON.parse(text);
+    const questions = normalizeGeneratedQuestions(parsed.questions || [], { section, chapter: topic || chapter, difficulty, quiz });
+
+    if (!questions.length) {
+      return res.status(502).json({ message: "Gemini returned no valid questions. Try again with a clearer topic." });
+    }
+
+    res.json({ questions });
+  } catch (error) {
+    console.error("Gemini question generation error:", error);
+    res.status(500).json({ message: "Gemini question generation failed. Check server logs and API configuration." });
+  }
+});
+
 function requireDatabase(req, res, next) {
   if (mongoose.connection.readyState !== 1) {
     return res.status(503).json({
@@ -56,55 +185,8 @@ const scoreSchema = new mongoose.Schema({
   date: { type: Date, default: Date.now }
 });
 
-const userSchema = new mongoose.Schema({
-  username: String,
-  password: String
-});
-
 const Score = mongoose.model("Score", scoreSchema);
-const User = mongoose.model("User", userSchema);
 const LEADERBOARD_LIMIT = 5;
-
-// Create user
-app.post("/signup", requireDatabase, async (req, res) => {
-  try {
-    const { username, password } = req.body;
-
-    if (!username || !password) {
-      return res.status(400).json({ message: "Username and password are required" });
-    }
-
-    const existingUser = await User.findOne({ username });
-
-    if (existingUser) {
-      return res.status(409).json({ message: "User already exists" });
-    }
-
-    await User.create({ username, password });
-    res.json({ message: "Signup successful" });
-  } catch (err) {
-    console.error("Signup error:", err);
-    res.status(500).json({ message: "Signup failed" });
-  }
-});
-
-// Login user
-app.post("/login", requireDatabase, async (req, res) => {
-  try {
-    const { username, password } = req.body;
-
-    const user = await User.findOne({ username, password });
-
-    if (!user) {
-      return res.status(401).json({ message: "Invalid username or password" });
-    }
-
-    res.json({ message: "Login successful", username: user.username });
-  } catch (err) {
-    console.error("Login error:", err);
-    res.status(500).json({ message: "Login failed" });
-  }
-});
 
 // Save score
 app.post("/save-score", requireDatabase, async (req, res) => {

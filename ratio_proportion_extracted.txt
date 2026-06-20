@@ -1,0 +1,112 @@
+Ratio & Proportion
+If 2A = 3B = 4C, then A : B : C is
+2 : 3 : 4 b. 4 : 3 : 2 c. 6 : 4 : 3 d. 3 : 4 : 6
+If x:y = 5 : 6, then (: ( is
+7 : 6 b. 11 : 3 c. 3 : 11 d. 6 : 7
+If p : q : r = 1 : 2 : 4, then . is equal to
+5 b. 2q c. 5p d. 4r
+If a : (b + c) = 1 : 3 and c : (a + b) = 5:7, then b : (a + c) is equal to
+1 : 2 b. 2 : 3 c. 1 : 3 d. 2 : 1
+If a : b = c : d = e : f = 1 : 2, then (3a + 5c + 7e) : (3b + 5d +7f) is equal to
+8 : 7 b. 2 : 1 c. 1 : 4 d. 1 : 2
+If A : B : C = 2 : 3 : 4, then ratio : : is equal to
+8 : 9 : 16 b. 8 : 9 : 12 c. 8 : 9 : 24 d. 4 : 9 : 16
+If a quantity is divided in the ratio 3 : 5, the larger part is 75. Find the quantity.
+120 b. 130 c. 240 d. 150
+If two times of A is equal to three times of B and also equal to four times of C, then A : B : C is
+2 : 3 : 4 b. 3 : 4 : 2 c. 4 : 6 : 3 d. 6 : 4 : 3
+Rs. 6400 are divided among three workers in the ratio : 2: . The share (in Rs.) of the second worker is
+3200 b. 3840 c. 2560 d. 3000
+Two numbers are in the ratio 1 : 3. If their sum is 240, then their difference is
+120 b. 108 c. 100 d. 96
+A sum of Rs. 9000 is to be distributed among A, B and C in the ratio 4 : 5 : 6. What will be the difference between A’s and C’s share ?
+Rs.600 b. Rs.1000 c. Rs.900 d. Rs.1200
+Three numbers are in the ratio : : . The difference between the greatest and the smallest numbers is 36. The numbers are
+72, 84, 108 b. 60, 72, 96 c. 72, 84, 96 d. 72, 96, 108
+A box filled with paper bundles weights 36 kg. If the weight of the box and paper bundles respectively are in the ratio of 3 : 22, then the weight of the papers (in g) is
+30680 b. 30710 c. 31500 d. 31680
+The prices of a refrigerator and a television set are in the ratio 5 : 3. If the refrigerator costs Rs. 5500 more than the television set. Then, the price of the refrigerator is
+Rs. 27500 b. Rs. 8250 c. Rs. 13750 d. Rs.16500
+The ratio of copper and zinc in brass is 13 : 7. How much zinc will be there in 100 kg of brass ?
+20 kg b. 55 kg c. 35 kg d. 40 kg
+A total profit of Rs. 3600 is to be distributed amongst A, B and C such that A : B = 5 : 4 and B : C = 8 : 9. The share of C in the profit is
+Rs. 1200 b. Rs. 1500 c. Rs. 1650 d. Rs. 1700
+A sum of money is divided among A, B, C and D in the proportion of 7 : 6 : 3 : 5. If B gets Rs. 270 more than C, then share of D is
+Rs. 250 b. Rs. 350 c. Rs. 450 d. Rs. 455
+Divide Rs. 1250 among A, B and C, so that A gets of B’ s share and C gets of A’s share.
+Rs. 200, Rs. 800, Rs.250 b. Rs. 200, Rs.900, Rs.150
+c. Rs.150,Rs.800,Rs.300 d. Rs.200, Rs.900, Rs.75
+The salaries of A, B and C are in the ratio 1 : 3 : 4. If the salaries are increased by 5%, 10% and 15% respectively, then the increased salaries will be in the ratio
+20 : 66 : 95 b. 21 : 66 : 95 c. 21: 66 :92 d.19 :66 : 92
+Two numbers are in the ratio 1 : 2 . When each of these is increased by 15, they become in the ratio 1 : 2 . The greater of the numbers is
+27 b. 36 c. 48 d. 64
+The numerator and denominator of a fraction are in the ratio of 2 : 3. If 6 is subtracted from the numerator, the result is a fraction that has a value of the original fraction. The numerator of the original fraction is
+6 b. 18 c. 27 d. 36
+By mistake, instead of dividing Rs.117 among A, B and C in the ratio ,, It was divided in the ratio Of 2 : 3 : 4. Who gains the most and by how much ?
+A, Rs.28 b. B, Rs.3 c. C, Rs.20 d. C, Rs.25
+The ratio of 3 positive numbers is 2 : 3 : 5 and the sum of their squares is 608. The three numbers are
+2, 3, 5 b. 10, 15, 25 c. 8, 12, 20 d. 4, 6, 10
+There is a ratio of 5 : 4 between two numbers. If 40 per cent of the first is 12, then 50% of the second number is
+12 b. 24 c. 18 d. 20
+Two numbers are such that the square of one is 224 less than 8 times the square of the other. If the numbers are in the ratio of 3 : 4, then their values are
+12, 16 b. 6, 8 c. 9, 12 d. 12, 9
+94 is divided into two parts in such a way that the fifth part of the first and the eight part of the Second are in the ratio 3 : 4. The first part is
+30 b. 36 c. 40 d. 28
+Three numbers are in the ratio 5 : 6 : 7. If the product of the numbers is 5670, then the greatest number is
+15 b. 18 c. 21 d. 28
+The sum of three numbers is 68. If the ratio of the first to the second be 2 : 3 and that of the second to the third 5 : 3, then the second number is
+30 b. 58 c. 20 d. 48
+A, B, C and D purchase a gift worth Rs.60. A pays of what others are paying, B pays 1/3rd of what others are paying and C pays 1/4th of what others are paying. What is the amount paid by D ?
+14 b. 15 c. 16 d. 13
+Annual incomes of Amit and Veeri are in the ratio 3 : 2, while the ratio of their expenditures is 5 : 3. If at the end of the year each saves Rs. 1000, the annual income of Amit is
+Rs. 9000 b. Rs. 8000 c. Rs. 7000 d. Rs. 6000
+Three persons A, B and C whose salaries together amount to Rs. 72000 spend 80, 85 and 75 per Cent of their salaries respectively . if their savings are in the ratio 8 : 9 : 20, then A’ s salary is
+Rs. 20000 b. Rs.16000 c. Rs. 22000 d. Rs. 18000
+The incomes of A, B and C are in the ratio 7 : 9 : 12 and their spendings are in the ratio 8 : 9 : 15. If A saves th of his income, then the savings of A, B and C are in the ratio of
+69: 56:48 b. 47:74: 99 c. 37:72:49 d. 56 : 99 : 69
+The ratio of weekly incomes of A and B is 9 : 7 and the ratio of their expenditures is 4 : 3. If each saves Rs.200 per week, then the sum of their weekly incomes is
+Rs. 3600 b. Rs. 3200 c. Rs. 4800 d. Rs. 5600
+The ratio of the income to the expenditure of a family is 10 : 7. If the family’s expenses are Rs.10500, then savings of the family is
+Rs. 4500 b. Rs. 10000 c. Rs. 4000 d. Rs. 5000
+The ratio of income and expenditure of a person is 11 : 10. If he saves Rs.9000 per annum, his monthly income is
+Rs. 8000 b. Rs. 8800 c. Rs. 8500 d. Rs. 8250
+The income of A and B are in the ratio 5 : 3. The expenses of A, B and C are in the ratio 8 : 5 : 2. If C spends Rs.2000 and B saves Rs.700, then A saves
+Rs. 1500 b. Rs. 1000 c. Rs. 500 d. Rs. 250
+The ratio of incomes of two persons is 5 : 3 and that of their expenditures is 9 : 5. If they save Rs. 2600 and Rs. 1800 respectively, their incomes are
+Rs. 8000; Rs.4800 b. Rs. 6000; Rs.3600
+c. Rs.10000; Rs.6000 d. Rs.9000; Rs.5400
+Between two consecutive years my incomes are in the ratio of 2 : 3 and expenses in the ratio 5 : 9. If my income in the second year is Rs. 45000 and my expenses in the first year is Rs. 25000 my total savings for the two years is
+Nil b. Rs. 15000 c. Rs. 10000 d. Rs. 5000
+The ratio between two numbers is 2 : 3, if each number is increased by 4, the ratio between them becomes 5 : 7 The difference between the numbers is
+8 b. 6 c. 4 d. 2
+The students in three classes are in the ratio 2 : 3 : 5. If 40 students are increased in each class, the ratio changes to 4 : 5 : 7. Originally, the total number of students was
+100 b. 180 c. 200 d. 400
+Zinc and copper are in the ratio of 5 : 3 in 200 g an alloy. How much grams of copper be added to make the ratio as 3 : 5 ?
+133 b. c. 72 d. 66
+The ratio of the numbers of boys and girls of a school with 504 students is 13 : 11. What will be the new ratio if 12 more girls are admitted ?
+91 : 81 b. 81 : 91 c. 9 : 10 d. 10 : 9
+What number should be subtracted from both terms of the ratio 15 : 19 in order to make it 3 : 4 ?
+a. 9 b. 6 c. 5 d. 3
+A and B have money in the ratio 2 : 1. If A gives Rs.2 to B, the money will be in the ratio 1 : 1. What were the initial amounts they had ?
+Rs. 12 and Rs.6 b. Rs.16 and Rs.8
+c. Rs.8 and Rs. 4 d. Rs. 6 and Rs. 3
+In a money bag, there are Rs.1 coins, Rs.2 coins and Rs.5 coins. if the ratio of the number of coins be 4 : 3 : 2 and the total money in the bag is Rs.500, the amount of money in Rs. 2 denomination is
+Rs.250 b. Rs.200 c. Rs.150 d. Rs.100
+A sum of Rs. 86700 is to be divided among A, B and C in such a manner that for every rupee that A gets, B gets 90 paise and for every rupee that B gets, C gets 110 paise. B’s share will be
+Rs.26100 b. Rs. 27000 c. Rs. 28100 d. Rs. 28090
+A box has 210 coins of denominations Rs.1 and fifty paise only. The ratio of their respective values is 13 : 11. The number of Rs.1 coins is
+65 b. 66 c. 77 d. 78
+A box contains Rs.1, 50 paise and 25 paise coins in the ratio 8 : 5 : 3. If the total amount of money in the box is Rs. 112.50, then the number of 50 paise coins is
+80 b. 50 c. 30 d. 42
+The average age of three boys is 15 yr. If their ages are in the ratio of 3 : 5 : 7, then the age of the youngest boy (in years) is
+18 b. 21 c. 9 d. 15
+The ratio of the first and second class fares between two stations is 4 : 1 and that of the number of passengers travelling by the first and second class is 1 : 40. If Rs.11000 is collected as total fare, then the amount collected from the first class passengers is
+Rs.1375 b. Rs.3150 c. Rs. 800 d. Rs. 1000
+A man divides his property, so that his son’s share to his wife’s and wife’s share to his daughter’s are both as in the ratio 3 : 1. If the daughter gets Rs.10000 less than son, then the value (in rupees) of the whole property is
+Rs. 16250 b. Rs. 16000 c. Rs. 18250 d. Rs. 17000
+A man leaves Rs.8600 to be divided among 5 sons, 4 daughters and 2 nephews. If each daughter receives four times as much as each nephew, and each son receives five times as much as each nephew, how much does each daughter receive ?
+Rs.100 b. Rs. 600 c. Rs. 800 d. Rs. 1000
+In an examination, the number of those who passed and the number of those who failed were in the ratio 25 : 4. If five more had appeared and the number of failures was 2 less than earlier, the ratio of passers to failures would have been 22 : 3. The number who appeared at the examination, is
+145 b. 150 c. 155 d. 180
+The ratio of the first and second class train fares between two stations is 3 : 1 and that of the numbers of passengers travelling between the two stations by first and second classes is 1 : 50. If on a particular day, Rs. 1325 are collected from passengers travelling between the two stations, then the amount collected from the second class passengers is
+Rs. 1250 b. Rs. 1000 c. Rs. 850 d. Rs. 750

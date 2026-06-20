@@ -1,0 +1,84 @@
+Average
+Type1: (Fundamental/AP Based Problems)
+What is the average for 3, 4, 5,…., 91?
+A. 47 B. 48 C. 46 D. 43
+Find the average of first 10 multiples of 7
+A. 35.5 B. 37.5 C. 38.5 D. 40.5
+The average of four consecutive odd numbers is 24. Find the largest number.
+A. 25 B 27 C. 29 D. 31
+Find the average of all numbers between 6 and 34 which are divisible by 5
+A. 15 B. 20 C. 25 D.30
+What is the average of all two digit numbers which gives 4 remainder when divided by 9?
+A. 58 B 56 C. 53.5 D. 49
+There are 15 consecutive numbers, the average of smallest nine numbers is 47, what is the average of all the numbers?
+A. 50 B 51 C. 51.5 D. 52
+If The average of the first nine integers is 7 then What is the average of eleven consecutive integers?
+(a) 8 (b) 9 (c) 10 (d) Cannot be determined (e) None of these
+A grocer has a sale of Rs. 6435, Rs. 6927, Rs. 6855, Rs. 7230 and Rs. 6562 for 5 consecutive months. How much sale must he have in the sixth month so that he gets an average sale of Rs. 6500?
+A. Rs. 4991 B. Rs. 5991 C. Rs. 6001 D. Rs. 6991
+The average score of a cricketer for ten matches is 38.9 runs. If the average for first six matches is 42, then average for last four matches is
+A.33.25 B.32.25 C. 34.25 D. 34.50
+The average wages of a worker during a fortnight comprising 15 consecutive working days was Rs.90 per day. During the first 7 days, his average wages was Rs.87/day and the average wages during the last 7 days was Rs.92 /day. What was his wage on the 8th day?
+A. 83 B. 92 C. 90 D. 97
+Type2: (Weighted Average)
+If the average marks of three batches of 55, 60 and 45 students respectively is 50, 55, 60, then the average marks of all the students is
+A. 54.48 B. 54.68 C. 54.60 D. 54.58
+Kamlesh bought 65 books for Rs.1,050 from one shop and 50 books for Rs.1,020 from another. Then what is the average price he paid per book?
+1) Rs. 36.40 2) Rs. 18.20 3) Rs. 24 4) Rs. 18 5) None of these
+The average age of 80 boys in a class is 15. The average age of a group of 15 boys in the class is 16 and the average age of another 25 boys in the class is 14. What is the average age of the remaining boys in the class?
+1) 15.25 yr 2) 14 yr 3) 14.75 yr 4) Cannot be determined 5) None of these
+Type3: (Addition/Removal of Items)
+The average weight of a class of 24 students is 35 kg. If the weight of the teacher be included, the average rises by 400 g. The weight of the teacher is
+A.45 B. 50 C. 55 D. 60
+A batsman makes a score of 87 runs in the 17th match and thus increases his average by 3. Find his average after 17th match
+A. 36 B. 37 C. 38 D. 39
+Average of 10 matches is 32, How many runs one should score to increase his average by 4 runs.
+A. 70 B. 76 C. 78 D. 80
+Which one of the following numbers can be removed from the set S = {0, 2, 4, 5, 9} without changing the average of set S?
+A. 0 B. 2 C. 4 D. 5
+Average of five numbers is 27. If one number is excluded the average becomes 25. The excluded number is
+A. 35 B. 45 C. 55 D. 65
+The average age of the mother and her six children is 12 years which is reduced by 5 years if the age of the mother is excluded. How old is the mother?
+A. 40 B. 41 C. 42 D. 43
+When a student weighing 45 kgs left a class, the average weight of the remaining 59 students increased by 200g. What is the average weight of the remaining 59 students
+A. 55 B. 56 C. 57 D. 58
+The average of 50 numbers is 30. If two numbers, 35 and 40 are discarded, then the average of the remaining numbers is nearly:
+A. 28.32 B. 29.68 C. 28.78 D. 29.27
+The captain of a cricket team of 11 members is 26 years old and the wicket keeper is 3 years older. If the ages of these two are excluded, the average age of the remaining players is one year less than the average age of the whole team. What is the average age of the team?
+A. 23 years B. 24 years C. 25 years D. None of these
+Type4: (Replacements of items)
+The average weight of a group of 53 girls was calculated as 58 kgs. It was later discovered that the weight of one of the girls was read as 65 kgs., whereas her actual weight was 45 kgs. What is the actual average weight of the group of 53 girls ? (rounded off to two digits after decimal)
+A. 58.62 kgs. B. 58.37 kgs. C. 57.37 kgs. D. 57.62 kgs.
+The average marks in Science subject of a class of 20 students is 68. If the marks of two students were misread as 48 and 65 of the actual marks 72 and 61 respectively, then what would be the correct average?
+1) 68.5 2) 69 3) 69.5 4) 69.5 5) 66
+The average marks of 65 students in a class were calculated as 150. It was later realized that the marks of one of the students were calculated as 142, whereas his actual marks were 152 . What is the actual average marks of the group of 65 students?(Rounded off to two digits after decimal)
+A. 151.25 B. 150.15 C. 151.10 D. 150.19
+The average weight of 45 students in a class was calculated as 36 kg. It was later found that the weight of two students in the class was wrongly calculated. The actual weight of one of the boys in the class was 32 kg., but it was calculated as 34 kg. and the weight of another boy in the class was 45 kg.; where as it was calculates as 40 kg.Then what is the actual average weight of the 45 students in the calss? (Rounded off to two-digits after decimal)
+1) 36.07 kg 2) 36.16 kg 3) 35.84 kg 4) Cannot be determined 5) None of these
+Average weight of 10 people increased by 1.5 kg when one person of 45 kg is replaced by a new man. Then weight of the new man is
+50 B. 55 C. 60 D. 65
+Miscellaneous
+The average of 20 numbers is zero. Of them, at the most, how many may be greater than zero?
+A. 0 B. 1 C. 10 D. 19
+Average of ten positive numbers is x. If each number is increased by 10%, then x :
+A. remains unchanged B. may decrease C. may increase D. is increased by 10%
+A library has an average of 510 visitors on Sundays and 240 on other days. The average number of visitors per day in a month of 30 days beginning with a Sunday is:
+A. 250 B. 276 C. 280 D. 285
+The average monthly income of P and Q is Rs. 5050. The average monthly income of Q and R is Rs. 6250 and the average monthly income of P and R is Rs. 5200. The monthly income of P is:
+A. 3500 B. 4000 C. 4050 D. 5000
+Nine persons went to a hotel for taking their meals. Eight of them spent Rs.12 each on their meals and the ninth spent Rs.8 more than the average expenditure of all the nine. What was the total money spent by them.
+A. Rs. 115 B. Rs. 116 C. Rs. 117 D. Rs. 118
+The average age of a family of 5 members is 20 years. If the age of the youngest member be 10 years then what was the average age of the family at the time of the birth of the youngest member?
+A. 13.5 B. 14 C. 15 D. 12.5
+The average age of husband, wife and their child 3 years ago was 27 years and that of wife and the child 5 years ago was 20 years. The present age of the husband is:
+A. 35 years B. 40 years C. 50 years D. None of these
+There were 35 students in a hostel. Due to the admission of 7 new students the expenses of the mess were increased by Rs.42 per day while the average expenditure per head diminished by Re 1. What was the original expenditure of the mess?
+A. Rs. 450 B. Rs. 320 C. Rs. 550 D. Rs. 420
+In Arun's opinion, his weight is greater than 65 kg but less than 72 kg. His brother does not agree with Arun and he thinks that Arun's weight is greater than 60 kg but less than 70 kg. His mother's view is that his weight cannot be greater than 68 kg. If all are them are correct in their estimation, what is the average of different probable weights of Arun?
+A. 67 kg. B. 68 kg. C. 69 kg. D. Data inadequate E. None of these
+Answers:
+[TABLE]
+A | C | B | B | C | A | A | A | C | D | B | 4
+1 | A | D | B | C | A | C | C | B | A | D | 2 | B
+A | C | D | D | D | B | C | D | B | D | A
+[/TABLE]

@@ -1,0 +1,547 @@
+--- SLIDE 1 ---
+PARTNERSHIP
+LEV
+EL-L1
+--- SLIDE 2 ---
+PARTNERSHIP
+Basic Concepts of
+Partnership
+Type of Partnership and partners.
+Sharing
+of Profits
+(ratio-based sharing)
+Problems based on simple partnership
+Problems
+based on compound partnership
+Problems based on Active and
+s
+leeping partners
+Problems based on miscellaneous expenses like(charity, rent
+etc
+)
+Data
+Sufficiency-based
+Questions
+--- SLIDE 3 ---
+Partnership:
+When
+two or more persons make an association and invest money for running a certain business and after certain time
+receives
+profit in the ratio of their invested money and time period of investment, then such an association is called partnership and the persons involved in the partnership are called partners.
+Partners
+are of Two Types:
+1. Active or Working Partner
+A partner who not only invests money, but also take part in the business activities for which he draws a defined salary or gets some share from profit before its division is called an active partner.
+2. Sleeping Partner
+A partner who only invests money and does not take part in business activities is called sleeping partner
+PARTNERSHIP
+--- SLIDE 4 ---
+There are two different types of Partnerships based on the Investment and Time for which investment made:
+1.Simple partnership
+A
+simple partnership is one in which each of the partners invests
+a
+capital sum for the same time.
+Let us suppose that a partner A makes a contribution ‘x’ and a partner B makes a contribution ‘y’ in terms of capital investment.
+Then the formula for the Simple partnerships is:
+= (Profit of A/Profit of B) = (x/y)
+2.Compound partnership
+When
+partners invest money for different time periods, the partnerships are what we call the compound
+partnership. Let the partner A be in the partnership for a time of a and let ‘b’ be the time for which the partner B stays in the partnership
+The formula for the share of profit:
+= (Profit of A/Profit of B) = (
+x.a
+/
+y.b
+)
+PARTNERSHIP
+--- SLIDE 5 ---
+1.
+Time period is equal:
+When
+capital invested by the partners is given as Xl,X2,X3,... for same time
+period in
+a business, then Ratio of their profits
+P1
+: P2 : P3 :...=X1 : X2 : X3 :...
+2.
+Investment
+is equal:
+When
+Equal capital invested by the partners for different time period
+t1
+, t2, t3 …. in a business, then Ratio of their profits
+P1
+: P2 : P3 :...=t1 : t2 : t3 :...
+SIMPLE PARTNERSHIP
+--- SLIDE 6 ---
+When capital invested by the partners is given as Xl,X2,X3,... for different time period t1, t2 , t3 - - ■ -in a business, then Ratio of their
+profits
+P1: P2 : P3 :...=X1*t1 : X2*t2 : X3*t3 :...
+COMPOUND PARTNERSHIP
+--- SLIDE 7 ---
+Ratio of
+Investment:
+If
+p1:p2:p3 … is the ratio of profits and t1:t2:t3…. is ratio of time period,  then ratio of investments is  given by
+Ratio of  Time period
+If
+x1:x2:x3 … is the ratio of investments and p1:p2:p3…. is ratio of profits,  then ratio of time periods of investment is  given by
+Ratio between Investment ,Time & Profit
+--- SLIDE 8 ---
+1.
+Two partners A and B start a business by investing Rs. 8000 and Rs. 4500 respectively. What will the ratio of their profits at the end of the year
+?
+A.  16 : 9
+B.  5 : 8
+C.  9 : 16
+D.  8 : 9
+PARTNERSHIP
+--- SLIDE 9 ---
+2. If 5 (A's capital) = 12 (B's capital) = 18 (C's capital). Then the ratio of their profit after one year is
+:
+A.  18
+: 6 : 8
+B.
+5 : 12 : 18
+C.
+36 : 15 : 10
+D.
+12 : 18 : 25
+PARTNERSHIP
+--- SLIDE 10 ---
+3. A, B and C invested 13,000, 17,000 and 5,000 respectively in a business. At the end of the year, they earn a profit of 1,400. B’s share of profit
+is
+A.  Rs
+. 690
+B.
+Rs
+. 520
+C.
+Rs
+. 680
+D.
+Rs
+. 600
+PARTNERSHIP
+--- SLIDE 11 ---
+4. A, B and C entered into partnership in a business. A got 3 / 5 of the profit and B and C distributed the remaining profit equally. If C got
+Rs
+. 400 less than A, the total profit
+was
+A.  Rs
+. 700
+B.
+Rs
+. 1000
+C.
+Rs
+. 600
+D.
+Rs
+. 800
+PARTNERSHIP
+--- SLIDE 12 ---
+5. A, B and C entered into a partnership. A invested
+Rs
+. 2,560 and B
+Rs
+. 2,000. At the end of the year, they gained Rs.1,105, out of which A got
+Rs
+. 320. C’s capital was.
+A.  Rs
+. 4280
+B.
+Rs
+. 2840
+C.
+Rs
+. 4820
+D.
+Rs
+. 4028
+PARTNERSHIP
+--- SLIDE 13 ---
+6. Arjun,
+Brijesh
+and
+Chandan
+together invested
+Rs
+50,000 in a startup. Arjun invested 4000 rupees more than
+Brijesh
+and
+Brijesh
+invested 5000 rupees more than
+Chandan
+. How much amount will Arjun get out of the total profit of Rs 35,000
+?
+A.  Rs
+. 14700
+B.
+Rs
+. 12000
+C.
+Rs
+. 16800
+D.
+Rs
+. 15000
+PARTNERSHIP
+--- SLIDE 14 ---
+7. A, B and C enter into a partnership. A invests 2400 for 4 years, B 2800 for
+8
+years and
+C 2000
+for 10 years. Find the ratio of their profit.
+A.  6
+: 7 : 5
+B.
+28 : 25 : 12
+C.
+12 : 25 : 28
+D.
+12 : 28 : 25
+PARTNERSHIP
+--- SLIDE 15 ---
+8. A, B and C enter into a partnership and invest their capital in the ratio
+4
+: 8 : 5. Their period of investment are in the ratio 6 : 3 : 5. In what ratio would they distribute their profits?
+A.  25
+: 24 : 28
+B.
+28 : 25 : 26
+C.
+24 : 24 : 25
+D.
+24 : 28 : 25
+PARTNERSHIP
+--- SLIDE 16 ---
+9. A, B and C enter into a partnership. Their capital contribution is in the ratio 3 : 4 : 5. At the end of the business term they share profits in the ratio 2 : 3 : 4. Find the ratio of time for which they invest their capitals
+.
+A.  3
+: 4 : 5
+B.
+40 : 48 : 45
+C.
+40 : 45 : 48
+D.
+45 : 48 : 40
+PARTNERSHIP
+--- SLIDE 17 ---
+10. A, B and C invest their capital into a partnership business in the following manner; A invests one-half of the capital for three- fourth of the time, B invests one-third of the capital for one-half of the time and C invests the remaining capital for the whole time. Find profit
+ratio
+A.  3
+: 4 : 5
+B.
+9 : 4 : 4
+C.
+4 : 9 : 4
+D.
+10 : 5 : 3
+PARTNERSHIP
+--- SLIDE 18 ---
+11. A, B, C enter into a partnership. A contributes
+Rs
+. 3,20,000 for 4 months,
+B contributes Rs
+. 5,10,000 for 3 months and C contributes
+Rs
+. 2,70,000 for 5 months. If the total profit
+be Rs
+. 1,24,800, then A’s share in the profit
+is
+A.  Rs
+. 38400
+B.
+Rs
+. 35000
+C.
+Rs
+. 30000
+D.
+Rs
+. 39500
+PARTNERSHIP
+--- SLIDE 19 ---
+12. A invests 64,000 in a business. After few months B joined him with 48,000. At the end of year, the total profit was divided between them in the ratio 2 : 1. After how many months did
+B join?
+A.  8
+months
+B.
+2 months
+4
+months
+6
+months
+PARTNERSHIP
+--- SLIDE 20 ---
+13. A starts business with
+Rs
+. 3500/- and after 5 months, B joins with A as his partner. After a year, the profit is divided in the ratio 2 : 3. What is B’s contribution in the capital
+?
+A.  Rs
+. 9000
+B.   Rs
+. 8500
+C.   Rs
+. 8000
+D.
+Rs
+. 7000
+PARTNERSHIP
+--- SLIDE 21 ---
+14. A starts a business with some amount and after 5 months B joined him with Rs. 12000. If A's annual profit is Rs. 6400 out of total profit of Rs. 12800. Find the amount invested by A
+?
+A.  Rs
+. 15000
+B.   Rs
+. 13000
+C.  Rs
+. 14000
+D.
+Rs. 7000
+PARTNERSHIP
+--- SLIDE 22 ---
+15.
+A and B began business with Rs.3000 and Rs.4000 after 8 months, A withdraws Rs.1000 and B advances Rs.1000 more. At the end of the year, their profits amounted to Rs.630. find the share of A
+?
+75
+125
+240
+354
+PARTNERSHIP
+--- SLIDE 23 ---
+16.
+Ravi and
+Shyam
+enter into a partnership and together start a business with contributions of
+Rs
+. 15000 and 20000 respectively. After 4 months Mohan also joins them with contribution of 22500. After 9 months Shyam withdraws his contribution. At the end of the year there is a profit of 9000. Find the share of each in the profit
+.
+A.  Rs
+. 5000
+B.
+Rs
+. 3000
+C.  Rs
+. 4000
+D.
+Rs
+. 2000
+PARTNERSHIP
+--- SLIDE 24 ---
+17.
+A and B enter into partnership and invest in stock market trading. Their investments initially were
+Rs
+. 50000 and
+Rs
+. 45000. After 4 months A withdraws half his capital. At the end of 8 months B withdraws half his capital and C joins them with a capital of
+Rs
+. 70000. What should be the ratio in which the profit will be divided at the year-end?
+A.  40
+: 35 : 21
+B.
+40 : 45 : 28
+C.  40
+: 28 : 21
+D.
+None
+PARTNERSHIP
+--- SLIDE 25 ---
+18.
+Mr. Das started a business by investing ₹7500 and after some months Mr. Kumar joined Mr. Das by investing ₹3000. If at the end of 2 years of business, Mr. Kumar earned 1/5 of the total profit then after how many months had Mr. Kumar joined the business
+?
+A.  10
+months
+B.
+9 months
+C.
+6 months
+D.
+8 months
+PARTNERSHIP
+--- SLIDE 26 ---
+19.
+At the beginning of a partnership business, the capital of B was 3 / 2 times that of A. After 8 months B withdrew 1 / 2 of his capital and after 10 months A withdrew 1 / 4th of his capital. At the end of the year, if the profit incurred is
+Rs
+. 53,000, find the amount received by A.
+A.  Rs
+. 23000
+B.
+Rs
+. 23600
+C.
+Rs
+. 22000
+D.
+Rs
+. 24500
+PARTNERSHIP
+--- SLIDE 27 ---
+20.
+A, B and C started a business with their investments in the ratio 1 : 2 : 4. After 6 months
+A increased
+his capital by 50% and B invested twice the amount as before, while C withdrew 1 / 4 of his own investment. The ratio of their profits at the end of the year
+was
+A.  10
+: 5 : 9
+B.
+5 : 12 : 14
+C.
+6 : 9 : 17
+D.
+5 : 14 : 16
+PARTNERSHIP
+--- SLIDE 28 ---
+21.
+A and B are partners in a firm. A invests
+Rs
+. 15000 and B
+Rs
+. 25000. A is the working partner and gets 20% of the profit for his contribution in the management of the firm. B is the sleeping partner. If the profit is
+Rs
+. 475, find the share of B
+.
+A.  Rs
+. 237.5
+B.
+Rs
+. 257.5
+C.
+Rs
+. 247.5
+D.
+Rs
+. 238.5
+PARTNERSHIP
+--- SLIDE 29 ---
+22.
+A, B and C enter into partnership with capital contribution of
+Rs
+. 5,000,
+Rs
+. 7,500 and
+Rs
+. 10,000 respectively. A and B are the working partner and they get 30% and 20%
+respectively of
+the profit for managing the business. The balance profit is distributed in proportion to the capital investment. At the year-end, the total profit is
+Rs
+. 3600. Find the share of A.
+A.  Rs
+. 1280
+B.
+Rs
+. 1480
+C.
+Rs.
+1500
+D.
+Rs
+. 1200
+PARTNERSHIP
+--- SLIDE 30 ---
+23.
+A, B and C enter into partnership with capital contribution of
+Rs
+. 25,000,
+Rs
+. 30,000 and
+Rs
+. 15,000 respectively. A is the working partner and he gets 30% of the profit for managing the business. The balance profit is distributed in proportion to the capital investment. At the year-end, A gets
+Rs
+. 200 more than B and C together. Find the total profit.
+A.  Rs
+. 2500
+B.
+Rs
+. 2200
+C.
+Rs
+. 2000
+D.
+Rs
+. 2300
+PARTNERSHIP
+--- SLIDE 31 ---
+24.
+A, B and C started a business with initial investments of Rs. 12000, Rs. 15000 and Rs. 20000 respectively. After one year A and B made additional investments equal to 25% and 20% of their initial investments respectively whereas C withdrew 20% of his initial investment. Find the profit share of A out of the total profit of Rs. 3840 after two years
+.
+A.  Rs
+. 1750
+B.
+Rs. 1080
+C.
+Rs. 1600
+D.
+Rs. 1030
+PARTNERSHIP
+--- SLIDE 32 ---
+25.
+A and B start a business, with A investing the total capital of Rs.50000, on the condition that B pays A interest @ 10% per annum on his half of the capital. A is a working partner and receives Rs.1500 per month from the total profit and any profit remaining is equally shared by both of them. At the end of the year, it was found that the income of A is twice that of B. Find the total profit for the year?
+49000
+69000
+39000
+59000
+PARTNERSHIP
+--- SLIDE 33 ---
+26.
+A, B and C enter into a partnership. They invest Rs. 40,000, Rs. 80,000 and Rs. 1,20,000 respectively. At the end of the first year, B withdraws Rs. 40,000, while at the end of the second year, C withdraws Rs. 80,000. In what ratio will the profit be shared at the end of 3 years ?
+5 : 6 : 4
+3 : 4 : 7
+2 : 3 : 5
+1 : 3 : 5
+PARTNERSHIP
+--- SLIDE 34 ---
+27.
+A and B enter into partnership. A supplies whole of the capital amounting to Rs. 45000 with the condition that the profits to be equally divided and that B pays A interest on half of the capital at 10% per annum, but receives Rs. 120 per month for carrying on the concern. Find their total yearly profit when B's income is one half of A's income.
+9000
+9120
+9180
+9260
+None of these
+PARTNERSHIP
+--- SLIDE 35 ---
+28.
+Ramesh and Rajesh start a business with investments of Rs. 2500 and Rs. 2250 respectively. After 2 months, Ramesh takes out Rs.1250 from his capital. After 1 more month, Rajesh takes out Rs.750 of his capital while Mahesh joins them with a capital of Rs. 3500. At the end of 6 months, they earn a profit of Rs. 2540. Which of the following is the share of each member in the profit ?
+Ramesh - Rs. 900, Rajesh - Rs. 800, Mahesh - Rs. 840
+Ramesh - Rs. 800, Rajesh - Rs. 900, Mahesh - Rs. 840
+Ramesh - Rs. 800, Rajesh - Rs. 900, Mahesh - Rs. 940
+Ramesh - Rs. 840, Rajesh - Rs. 920, Mahesh - Rs. 840
+PARTNERSHIP
+--- SLIDE 36 ---
+29.
+Ravi,
+Gagan
+and Nitin are running a business firm in partnership. What is
+Gagan's
+share in the profit earned by them?
+I. Ravi,
+Gagan
+and Nitin invested the amounts in the ratio of 2 : 4 : 7.
+II. Nitin's share in the profit is Rs. 8750.
+A.	I alone sufficient while II alone not sufficient to answer
+B.	II alone sufficient while I alone not sufficient to answer
+C.	Either I or II alone sufficient to answer
+D.	Both I and II are not sufficient to answer
+E.	Both I and II are necessary to answer
+PARTNERSHIP
+--- SLIDE 37 ---
+30.
+There were three friends named A, B, and C. They started their business together by investing the money in the ratio of 2: 5: 4 respectively. Furthermore, money was invested for a period of 3 years. If the total investment did is Rs. 33,000 rupees, what was the share of A in the overall profit made by them?
+The average profit per year was
+Rs
+. 5500.
+The profit made was 1/2 of the overall investment in three years.
+A.	I alone sufficient while II alone not sufficient to answer
+B.	II alone sufficient while I alone not sufficient to answer
+C.	Either I or II alone sufficient to answer
+D.	Both I and II are not sufficient to answer
+E.	Both I and II are necessary to answer
+PARTNERSHIP
+--- SLIDE 38 ---
+38
+Any
+Doubts
+???
